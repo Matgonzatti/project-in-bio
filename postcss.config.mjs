@@ -1,4 +1,6 @@
 const config = {
+  content: [
+  ],
   plugins: {
     "@tailwindcss/postcss": {},
   },
